@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { FiArrowRight, FiCheckCircle, FiMonitor, FiCode, FiPalette, FiTool, FiStar, FiUsers } from 'react-icons/fi'
+import { FiArrowRight, FiCheckCircle, FiMonitor, FiCode, FiImage, FiTool, FiStar, FiUsers } from 'react-icons/fi'
 import { motion } from 'framer-motion'
 import { Button } from '@/components/Button'
 import { Card } from '@/components/Card'
@@ -19,7 +19,7 @@ const services = [
     href: '/services',
   },
   {
-    icon: FiPalette,
+    icon: FiImage,
     title: 'Graphic Design',
     description: 'Flyers, Social media posts, Branding - professional designs that make your business stand out.',
     href: '/services',
