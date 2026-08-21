@@ -1,0 +1,3 @@
+"use client";
+import { Button } from "@/components/ui/button";
+export default function Error({ reset }: { error: Error & { digest?: string }; reset: () => void }) { return <div className="mx-auto max-w-xl px-6 py-24 text-center"><p className="text-sm font-bold uppercase tracking-widest text-blue-700">Something went wrong</p><h1 className="mt-4 text-3xl font-black text-slate-950">We could not load this page.</h1><p className="mt-4 text-slate-600">Please try again. If the problem continues, contact Selase I.T. Solutions on WhatsApp.</p><Button className="mt-8" onClick={reset}>Try again</Button></div>; }

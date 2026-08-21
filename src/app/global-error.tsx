@@ -1,0 +1,2 @@
+"use client";
+export default function GlobalError({ reset }: { error: Error & { digest?: string }; reset: () => void }) { return <html lang="en"><body><main style={{ fontFamily: "Arial, sans-serif", maxWidth: 640, margin: "0 auto", padding: "96px 24px", textAlign: "center" }}><h1>Something went wrong.</h1><p>Please try again or contact Selase I.T. Solutions on WhatsApp.</p><button onClick={reset} style={{ padding: "12px 20px", border: 0, borderRadius: 10, background: "#1d4ed8", color: "white", fontWeight: 700 }}>Try again</button></main></body></html>; }

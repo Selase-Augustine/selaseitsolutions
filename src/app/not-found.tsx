@@ -1,0 +1,2 @@
+import { ButtonLink } from "@/components/ui/button";
+export default function NotFound() { return <div className="mx-auto max-w-xl px-6 py-24 text-center"><p className="text-sm font-bold uppercase tracking-widest text-blue-700">404 · Page not found</p><h1 className="mt-4 text-4xl font-black text-slate-950">This page has moved or does not exist.</h1><p className="mt-4 text-slate-600">Let’s get you back to a useful starting point.</p><ButtonLink href="/" className="mt-8">Return home</ButtonLink></div>; }
